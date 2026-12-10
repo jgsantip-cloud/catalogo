@@ -143,9 +143,9 @@
       "arte_pronta": true,
       "entrada": "2026-10-26",
       "fipe_abaixo": null,
-      "preco_antes_fmt": "R$ 248.890",
-      "queda_fmt": "R$ 5 mil a menos",
-      "baixou_em": "2026-11-24"
+      "preco_antes_fmt": null,
+      "queda_fmt": null,
+      "baixou_em": null
     },
     {
       "id": "f8f33ffcf9ef",
@@ -563,9 +563,9 @@
       "arte_pronta": true,
       "entrada": "2026-10-24",
       "fipe_abaixo": "R$ 4 mil abaixo da FIPE",
-      "preco_antes_fmt": "R$ 116.890",
-      "queda_fmt": "R$ 3 mil a menos",
-      "baixou_em": "2026-11-24"
+      "preco_antes_fmt": null,
+      "queda_fmt": null,
+      "baixou_em": null
     },
     {
       "id": "47db522c503f",
@@ -710,9 +710,9 @@
       "arte_pronta": true,
       "entrada": "2026-09-24",
       "fipe_abaixo": null,
-      "preco_antes_fmt": "R$ 95.890",
-      "queda_fmt": "R$ 4 mil a menos",
-      "baixou_em": "2026-11-24"
+      "preco_antes_fmt": null,
+      "queda_fmt": null,
+      "baixou_em": null
     },
     {
       "id": "6829617129a9",
