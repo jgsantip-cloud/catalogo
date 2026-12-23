@@ -143,9 +143,9 @@
       "arte_pronta": true,
       "entrada": "2026-11-13",
       "fipe_abaixo": "R$ 17 mil abaixo da FIPE",
-      "preco_antes_fmt": "R$ 259.890",
-      "queda_fmt": "R$ 10 mil a menos",
-      "baixou_em": "2026-12-07"
+      "preco_antes_fmt": null,
+      "queda_fmt": null,
+      "baixou_em": null
     },
     {
       "id": "22c038980228",
@@ -479,9 +479,9 @@
       "arte_pronta": true,
       "entrada": "2026-08-20",
       "fipe_abaixo": "R$ 17 mil abaixo da FIPE",
-      "preco_antes_fmt": "R$ 139.890",
-      "queda_fmt": "R$ 5 mil a menos",
-      "baixou_em": "2026-12-07"
+      "preco_antes_fmt": null,
+      "queda_fmt": null,
+      "baixou_em": null
     },
     {
       "id": "2029ca07e648",
@@ -736,6 +736,27 @@
       "baixou_em": null
     },
     {
+      "id": "58451cbfb964",
+      "marca": "Volkswagen",
+      "titulo": "Volkswagen Virtus",
+      "versao": "1.0 200 TSI COMFORTLINE AUTOMÁTICO",
+      "ano": 2024,
+      "km": 31777,
+      "km_fmt": "31.777 km",
+      "preco": 101049.0,
+      "preco_fmt": "R$ 101.049",
+      "capa": "https://s3.agsistema.net/7207/vehicles/2937923/photos/iDc5J4EdlOVR5VB4d3MZdlcQvVIkuY5O.jpg",
+      "arte": "artes/58451cbfb964.png",
+      "qr": "qr/58451cbfb964.png",
+      "blindado": false,
+      "arte_pronta": true,
+      "entrada": "2026-12-15",
+      "fipe_abaixo": null,
+      "preco_antes_fmt": null,
+      "queda_fmt": null,
+      "baixou_em": null
+    },
+    {
       "id": "b71e33f14b3f",
       "marca": "Nissan",
       "titulo": "Nissan Versa",
@@ -752,27 +773,6 @@
       "arte_pronta": true,
       "entrada": "2026-12-04",
       "fipe_abaixo": "R$ 5 mil abaixo da FIPE",
-      "preco_antes_fmt": null,
-      "queda_fmt": null,
-      "baixou_em": null
-    },
-    {
-      "id": "58451cbfb964",
-      "marca": "Volkswagen",
-      "titulo": "Volkswagen Virtus",
-      "versao": "1.0 200 TSI COMFORTLINE AUTOMÁTICO",
-      "ano": 2024,
-      "km": 31777,
-      "km_fmt": "31.777 km",
-      "preco": 95890.0,
-      "preco_fmt": "R$ 95.890",
-      "capa": "https://s3.agsistema.net/7207/vehicles/2937923/photos/iDc5J4EdlOVR5VB4d3MZdlcQvVIkuY5O.jpg",
-      "arte": "artes/58451cbfb964.png",
-      "qr": "qr/58451cbfb964.png",
-      "blindado": false,
-      "arte_pronta": true,
-      "entrada": "2026-12-15",
-      "fipe_abaixo": "R$ 3 mil abaixo da FIPE",
       "preco_antes_fmt": null,
       "queda_fmt": null,
       "baixou_em": null
@@ -841,6 +841,27 @@
       "baixou_em": null
     },
     {
+      "id": "93e93017c8f0",
+      "marca": "Nissan",
+      "titulo": "Nissan Versa",
+      "versao": "1.6 16V FLEX ADVANCE XTRONIC",
+      "ano": 2024,
+      "km": 40000,
+      "km_fmt": "40.000 km",
+      "preco": 93890.0,
+      "preco_fmt": "R$ 93.890",
+      "capa": "https://s3.agsistema.net/6594/vehicles/2949193/photos/VrsRXLR208EIhGUUOSrtdxar4X2UG6p3CEZd.jpg",
+      "arte": "artes/93e93017c8f0.png",
+      "qr": "qr/93e93017c8f0.png",
+      "blindado": false,
+      "arte_pronta": true,
+      "entrada": "2026-12-22",
+      "fipe_abaixo": null,
+      "preco_antes_fmt": null,
+      "queda_fmt": null,
+      "baixou_em": null
+    },
+    {
       "id": "f4e8e184d923",
       "marca": "Mitsubishi",
       "titulo": "Mitsubishi Asx",
@@ -902,6 +923,27 @@
       "preco_antes_fmt": "R$ 95.890",
       "queda_fmt": "R$ 5 mil a menos",
       "baixou_em": "2026-12-21"
+    },
+    {
+      "id": "780533040af4",
+      "marca": "Volkswagen",
+      "titulo": "Volkswagen Virtus",
+      "versao": "1.0 170 TSI AUTOMÁTICO",
+      "ano": 2025,
+      "km": 20137,
+      "km_fmt": "20.137 km",
+      "preco": 89890.0,
+      "preco_fmt": "R$ 89.890",
+      "capa": "https://s3.agsistema.net/6596/vehicles/2881812/photos/N62OnkjoLLgIKkkea81rr7SQp8b6GRLGMJC0.jpg",
+      "arte": "artes/780533040af4.png",
+      "qr": "qr/780533040af4.png",
+      "blindado": false,
+      "arte_pronta": true,
+      "entrada": "2026-10-30",
+      "fipe_abaixo": "R$ 7 mil abaixo da FIPE",
+      "preco_antes_fmt": null,
+      "queda_fmt": null,
+      "baixou_em": null
     },
     {
       "id": "6829617129a9",
@@ -1087,7 +1129,7 @@
       "blindado": false,
       "arte_pronta": true,
       "entrada": "2026-12-14",
-      "fipe_abaixo": "R$ 7 mil abaixo da FIPE",
+      "fipe_abaixo": "R$ 5 mil abaixo da FIPE",
       "preco_antes_fmt": null,
       "queda_fmt": null,
       "baixou_em": null
